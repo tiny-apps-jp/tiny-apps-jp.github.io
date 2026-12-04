@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>あいことば帳 サポート</title>
+<meta name="description" content="iPhoneアプリ「あいことば帳」のサポートページです。使い方とよくある質問、お問い合わせ先。">
+<style>
+  :root {
+    --bg: #faf8fd;
+    --card: #ffffff;
+    --text: #23202b;
+    --sub: #6b6578;
+    --accent: #7b4fd6;
+    --accent-soft: #efe8fc;
+    --line: #e6e1ef;
+    --warn-soft: #fff3e6;
+    --warn: #b35a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16141b;
+      --card: #201d27;
+      --text: #ece9f2;
+      --sub: #a9a3b6;
+      --accent: #b394ff;
+      --accent-soft: #2c2540;
+      --line: #332e3d;
+      --warn-soft: #3a2a17;
+      --warn: #ffb366;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+    font-size: 16px;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  .app { display: flex; align-items: center; gap: 12px; color: var(--accent); font-weight: 700; }
+  .app span.mark {
+    width: 40px; height: 40px; border-radius: 10px;
+    background: var(--accent); color: #fff;
+    display: grid; place-items: center; font-size: 22px;
+  }
+  h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+  .lead { color: var(--sub); margin: 4px 0 0; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 4px 18px 14px;
+    margin-top: 16px;
+  }
+  h2 { font-size: 18px; margin: 16px 0 6px; }
+  ol, ul { padding-left: 1.3em; margin: 6px 0; }
+  li { margin: 4px 0; }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  details:first-of-type { border-top: none; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 8px 0 0; }
+  .notice {
+    background: var(--warn-soft);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin: 8px 0;
+  }
+  .notice strong { color: var(--warn); }
+  .contact {
+    background: var(--accent-soft);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin: 8px 0;
+  }
+  a { color: var(--accent); }
+  footer { margin-top: 32px; color: var(--sub); font-size: 14px; text-align: center; }
+  footer a { margin: 0 6px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="app"><span class="mark">🔑</span>あいことば帳</div>
+  <h1>サポート</h1>
+  <p class="lead">サイトやお店のパスワードを、このiPhoneの中だけにしまっておく帳面のアプリです。Face IDなどでひらき、パスワードはワンタップでコピー。前に使っていたパスワードも残ります。インターネットには一切つながりません。</p>
+
+  <section>
+    <h2>はじめかた</h2>
+    <ol>
+      <li>Face ID（またはTouch ID・iPhoneのパスコード）でひらきます。</li>
+      <li>一覧の右上の［＋］から、サイトやお店の名前・ID・パスワードを登録します。［パスワードを自動で作る］で、強いパスワードも作れます。</li>
+      <li>ログインするときは、一覧のコピーボタンをタップして、ログイン画面に貼り付けます。</li>
+      <li>設定の［バックアップを作る］から、合言葉つきのバックアップファイルを作っておきましょう。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>機種変更・故障にそなえて</h2>
+    <div class="notice">
+      <p><strong>大切：</strong>本アプリのデータは、このiPhoneにしか開けないカギで暗号化しています。そのため、<strong>iPhoneのバックアップ（iCloudバックアップなど）から新しいiPhoneに移しても、データは開けません。</strong></p>
+      <p>機種変更や故障にそなえて、設定の［バックアップを作る］で合言葉つきのバックアップファイルを作り、「ファイル」アプリのiCloud Driveやパソコンなど、iPhoneの外に保管してください。新しいiPhoneでは［バックアップから戻す］で読み込めます。</p>
+    </div>
+    <p>合言葉を忘れると、バックアップファイルはだれにも（開発者にも）開けません。合言葉は紙に書いて、家の安全な場所に保管するのがおすすめです。</p>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+    <details>
+      <summary>Face IDでひらけません</summary>
+      <p>Face IDがうまくいかないときは、iPhoneのパスコードでもひらけます。iPhoneにパスコードを設定していない場合は、本アプリをひらけません。「設定」アプリでパスコードを設定してください。</p>
+    </details>
+    <details>
+      <summary>パスワードを表示しても、すぐに●●●●に戻ります</summary>
+      <p>人に見られないように、決めた秒数（はじめは10秒）で隠れます。設定の［パスワードを見せる時間］で変えられます。</p>
+    </details>
+    <details>
+      <summary>コピーしたパスワードが貼り付けられません</summary>
+      <p>コピーしたパスワードは、決めた秒数（はじめは60秒）で自動的に消えます。消えていたら、もう一度コピーしてください。設定の［コピーが消えるまで］で長くできます。また、ほかの端末（Macなど）には貼り付けられないようにしています。</p>
+    </details>
+    <details>
+      <summary>貼り付けに行って戻ると、毎回カギがかかります</summary>
+      <p>ほかのアプリに切り替えると、すぐにカギがかかるようになっています。設定の［カギをかけるまで］を「30秒」などにすると、すぐ戻ってきたときはそのまま使えます。</p>
+    </details>
+    <details>
+      <summary>iPhoneを伏せて置いたらカギがかかりました</summary>
+      <p>アプリをひらいたまま、画面を下にして置くと、すぐにカギがかかります（「ぶぶっ」とふるえたら合図です）。設定の［裏返したらカギをかける］でオフにできます。</p>
+    </details>
+    <details>
+      <summary>パスワードを変えたら、前のパスワードはどうなりますか？</summary>
+      <p>編集でパスワードを変えて保存すると、前のパスワードは「前に使ったパスワード」に、使っていた期間といっしょに残ります。左にスワイプすると消せます。</p>
+    </details>
+    <details>
+      <summary>「かぶり」と表示されます</summary>
+      <p>ほかの登録と同じパスワードを使っているという意味です。ひとつのパスワードがもれると、ほかのサイトも危なくなるので、変えておくのがおすすめです。</p>
+    </details>
+    <details>
+      <summary>写真メモとは？</summary>
+      <p>パソコンの画面や手書きのメモを、写真で残せる機能です（1件に5枚まで）。写真も暗号化して本アプリの中に保存し、ふだんはぼかして表示します。［カメラで撮る］を使うと、「写真」アプリには残りません。「写真」アプリから選んだときは、元の写真が「写真」アプリに残るので、必要に応じて削除してください。</p>
+    </details>
+    <details>
+      <summary>アプリを削除するとどうなりますか？</summary>
+      <p>本アプリの中のデータは、すべて消えます。削除する前に、バックアップファイルを作っておいてください。</p>
+    </details>
+  </section>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <p>不具合やご要望は、こちらへお送りください。</p>
+    <div class="contact">
+      メール：<a href="mailto:k86666387@gmail.com?subject=%E3%81%82%E3%81%84%E3%81%93%E3%81%A8%E3%81%B0%E5%B8%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">k86666387@gmail.com</a>
+    </div>
+    <p>お返事までお時間をいただくことがあります。パスワードそのものは、メールに書かないでください。</p>
+  </section>
+
+  <footer>
+    <a href="privacy.html">プライバシーポリシー</a><br>
+    あいことば帳 開発者
+  </footer>
+</main>
+</body>
+</html>
