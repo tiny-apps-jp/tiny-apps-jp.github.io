@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>あいことば帳 プライバシーポリシー</title>
+<meta name="description" content="iPhoneアプリ「あいことば帳」のプライバシーポリシーです。">
+<style>
+  :root {
+    --bg: #faf8fd;
+    --card: #ffffff;
+    --text: #23202b;
+    --sub: #6b6578;
+    --accent: #7b4fd6;
+    --accent-soft: #efe8fc;
+    --line: #e6e1ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16141b;
+      --card: #201d27;
+      --text: #ece9f2;
+      --sub: #a9a3b6;
+      --accent: #b394ff;
+      --accent-soft: #2c2540;
+      --line: #332e3d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+    font-size: 16px;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { margin-bottom: 24px; }
+  .app { display: flex; align-items: center; gap: 12px; color: var(--accent); font-weight: 700; }
+  .app span.mark {
+    width: 40px; height: 40px; border-radius: 10px;
+    background: var(--accent); color: #fff;
+    display: grid; place-items: center; font-size: 22px;
+  }
+  h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+  .date { color: var(--sub); font-size: 14px; margin: 0; }
+  .summary {
+    background: var(--accent-soft);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin: 24px 0 8px;
+  }
+  .summary strong { color: var(--accent); }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 4px 18px 12px;
+    margin-top: 16px;
+  }
+  h2 { font-size: 18px; margin: 16px 0 4px; }
+  ul { padding-left: 1.3em; margin: 6px 0; }
+  li { margin: 4px 0; }
+  p { margin: 8px 0; }
+  .muted { color: var(--sub); font-size: 14px; }
+  a { color: var(--accent); }
+  footer { margin-top: 32px; color: var(--sub); font-size: 14px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="app"><span class="mark">🔑</span>あいことば帳</div>
+    <h1>プライバシーポリシー</h1>
+    <p class="date">制定日：2026年12月5日</p>
+  </header>
+
+  <div class="summary">
+    <p><strong>かんたんに言うと：</strong>「あいことば帳」（以下「本アプリ」）は、インターネットに一切つながりません。登録したパスワードや写真メモを、開発者や外部のサーバーに送ることはありません。データはすべて暗号化して、あなたのiPhoneの中だけに保存します。広告・アクセス解析・トラッキングもありません。</p>
+  </div>
+
+  <section>
+    <h2>1. 集める情報</h2>
+    <p>本アプリの開発者は、利用者の個人情報・パスワード・利用状況・端末の情報を一切集めていません。本アプリにはアカウント登録もなく、通信の機能も入っていません。</p>
+  </section>
+
+  <section>
+    <h2>2. iPhoneの中に保存する情報</h2>
+    <p>次の情報は、本アプリの機能のためにiPhoneの中にだけ保存されます。</p>
+    <ul>
+      <li>登録した内容（サイト・お店の名前、ID、パスワード、前に使ったパスワード、URL、メモ、ジャンル、登録日など）</li>
+      <li>写真メモ（あなたが撮った・選んだ写真を小さくしたもの）</li>
+      <li>設定（表示する秒数、カギをかけるまでの時間など）</li>
+    </ul>
+    <p>登録した内容と写真メモは、AES-GCM方式で暗号化して保存します。暗号化のカギは、iPhoneのキーチェーンに「このiPhoneだけ」で使える設定で保存しています。</p>
+    <p class="muted">iPhoneのバックアップ（iCloudバックアップなど）には、暗号化されたままのデータが含まれることがありますが、カギはほかの端末に移らないため、ほかのiPhoneでは開けません。</p>
+  </section>
+
+  <section>
+    <h2>3. Face ID・Touch ID</h2>
+    <p>本アプリをひらくときの本人確認に、iPhoneのFace ID・Touch ID・パスコードを使います。確認はiOSが行い、本アプリが顔や指紋の情報を受け取ったり保存したりすることはありません。</p>
+  </section>
+
+  <section>
+    <h2>4. カメラと写真</h2>
+    <p>写真メモを撮るときだけカメラを使います。本アプリの中で撮った写真は、「写真」アプリには保存しません。</p>
+    <p>「写真」アプリから選ぶときは、あなたが選んだ写真だけを読み込みます。写真ライブラリ全体を読むことはありません。読み込んだ写真は小さくしてから暗号化して保存し、撮影場所などの写真の付属情報は取りのぞきます。</p>
+  </section>
+
+  <section>
+    <h2>5. クリップボード</h2>
+    <p>パスワードをコピーすると、iPhoneのクリップボードに入ります。決めた秒数がたつと自動的に消え、ほかの端末（Macなど）には共有されない設定にしています。</p>
+  </section>
+
+  <section>
+    <h2>6. バックアップファイル</h2>
+    <p>設定の［バックアップを作る］では、あなたが決めた合言葉で暗号化したファイルを作り、あなたが選んだ場所（「ファイル」アプリなど）に保存します。保存先の管理は、あなたとその保存先のサービスによって行われます。本アプリがバックアップファイルを外部に送ることはありません。</p>
+  </section>
+
+  <section>
+    <h2>7. 第三者への提供</h2>
+    <p>本アプリは情報を集めないため、第三者に提供することもありません。広告や解析のためのツールも入っていません。</p>
+  </section>
+
+  <section>
+    <h2>8. データの削除</h2>
+    <p>登録や写真メモは、本アプリの中でいつでも削除できます。本アプリを削除すると、iPhoneの中に保存されたデータもすべて削除されます（あなたが作ったバックアップファイルは、保存した場所から削除してください）。</p>
+  </section>
+
+  <section>
+    <h2>9. このポリシーの変更</h2>
+    <p>内容を変更する場合は、このページでお知らせします。</p>
+  </section>
+
+  <section>
+    <h2>10. お問い合わせ</h2>
+    <p>本ポリシーについてのお問い合わせは、<a href="index.html">サポートページ</a>のお問い合わせ先からお願いします。</p>
+  </section>
+
+  <footer>あいことば帳 開発者</footer>
+</main>
+</body>
+</html>
